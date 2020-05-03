@@ -1,1 +1,1 @@
-gif recorder using bandicam and image hosted at imgbb
+gif recorded using bandicam and image hosted at imgbb
